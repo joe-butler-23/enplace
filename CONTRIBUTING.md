@@ -1,12 +1,9 @@
 # Contributing
 
-Thanks for looking at Enplace. This project is early-stage and largely
-agent-developed, so the engineering contract lives in agent-readable form.
+Thanks for looking at Enplace.
 
 ## Read first
 
-- [AGENTS.md](AGENTS.md) — the working contract: engineering principles,
-  repository boundaries, and verification requirements. Follow it.
 - [docs/repo-architecture.md](docs/repo-architecture.md) — module ownership
   and boundaries before you change code.
 
@@ -51,7 +48,7 @@ nix develop --command npm run preflight:release
 ## Verification plane
 
 Verification is local: the tracked hooks in [.githooks/](.githooks/) run the
-fast commit check and full push gate while preserving Beads hooks. A push hook
+fast commit check and full push gate. A push hook
 is not a release certificate. `npm run preflight:release` is the one authority: it
 performs one clean workspace install, checks the app and generated relay types,
 verifies the packed CLI, audits dependencies, builds the release, and probes

@@ -57,7 +57,7 @@ npm run preview
 
 Open `http://127.0.0.1:4173/`; a fresh cookbook is created for you. Set `VITE_ENPLACE_RELAY_URL` at build time to sync through a relay.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) before making changes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) before making changes.
 
 The public repository at [github.com/joe-butler-23/enplace](https://github.com/joe-butler-23/enplace) is a snapshot of this one, refreshed at each release by `scripts/publish-public.sh`.
 
